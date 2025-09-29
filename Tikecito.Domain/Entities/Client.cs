@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Tikecito.Domain.Entities
+{
+    public class Client
+    {
+        public Guid Id { get; private set; }
+        public string Name { get; private set; } = null!;
+        public string Email { get; private set; } = null!;
+        public DateTime BirthDate { get; private set; }
+    }
+}
