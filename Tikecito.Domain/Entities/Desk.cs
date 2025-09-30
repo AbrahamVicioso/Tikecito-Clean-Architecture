@@ -17,6 +17,7 @@ namespace Tikecito.Domain.Entities
             }
 
             Name = name;
+            Id = Guid.CreateVersion7();
         }
         public Guid Id { get; private set; }
         public string Name { get; private set; } = null!;

@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Tikecito.Application.Utilities.Mediator;
 
 namespace Tikecito.Application.UseCases.Desks.Commands.CreateDesk
 {
-    public class CommandCreateDesk
+    public class CommandCreateDesk : IRequest<Guid>
     {
         public required string Name { get; set; }
     }
